@@ -102,10 +102,11 @@ successive rotations was also tried and rejected: it made the model larger and t
 ## Objective
 
 ```math
-\min \sum_{r}\sum_{f \in F_r} (w_d + w_p n_f)\, d_f
-+ \sum_r (1 - z_r) \sum_{f \in F_r} (w_c + w_{cp} n_f)\bigl(1 + w_\pi(\pi_f - 1)\bigr)
-+ w_a \sum_r (z_r - x_{\bar a_r r})
-+ w_g \sum_f (z_{r(f)} - y_{\bar g_f f})
+\begin{aligned}
+\min\ & \sum_{r}\sum_{f \in F_r} (w_d + w_p n_f)\, d_f \\
+& + \sum_r (1 - z_r) \sum_{f \in F_r} (w_c + w_{cp} n_f)\bigl(1 + w_\pi(\pi_f - 1)\bigr) \\
+& + w_a \sum_r (z_r - x_{\bar a_r r}) + w_g \sum_f (z_{r(f)} - y_{\bar g_f f})
+\end{aligned}
 ```
 
 | Weight | Field | Default |
