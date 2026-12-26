@@ -51,7 +51,7 @@ ignores its effect on later ones.
 ## Architecture
 
 ```mermaid
-flowchart LR
+flowchart TD
     D[Synthetic dataset] --> S[Scenario engine]
     S --> B[Rule-based baseline]
     S --> O[CP-SAT optimizer]

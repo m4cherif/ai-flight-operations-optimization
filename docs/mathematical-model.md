@@ -23,10 +23,10 @@ All times are integer minutes from the start of the horizon.
 
 ## Decision variables
 
-- $z_r \in \{0,1\}$: rotation $r$ is operated.
-- $d_f \in \{0,\dots,D\}$: departure delay. Departure is $t_f = s_f + d_f$, arrival is $t_f + b_f$.
-- $x_{ar} \in \{0,1\}$: aircraft $a$ operates rotation $r$.
-- $y_{gf} \in \{0,1\}$: gate $g$ handles flight $f$.
+- $z_r \in \lbrace 0,1\rbrace$: rotation $r$ is operated.
+- $d_f \in \lbrace 0,\dots,D\rbrace$: departure delay. Departure is $t_f = s_f + d_f$, arrival is $t_f + b_f$.
+- $x_{ar} \in \lbrace 0,1\rbrace$: aircraft $a$ operates rotation $r$.
+- $y_{gf} \in \lbrace 0,1\rbrace$: gate $g$ handles flight $f$.
 
 ## Constraints
 
@@ -35,11 +35,15 @@ block time is within the type's maximum, and the seats of $a$ cover $n_f$ on eve
 
 **Assignment [C7, C15].** A cancelled rotation uses no aircraft and no gate.
 
-$$\sum_{a} x_{ar} = z_r \quad \forall r, \qquad \sum_{g} y_{gf} = z_r \quad \forall r,\ f \in F_r$$
+```math
+\sum_{a} x_{ar} = z_r \quad \forall r, \qquad \sum_{g} y_{gf} = z_r \quad \forall r,\ f \in F_r
+```
 
 **Delay bounds [C11, C13].**
 
-$$e_f z_r \le d_f \le D z_r$$
+```math
+e_f z_r \le d_f \le D z_r
+```
 
 If $e_f > D$, the rotation is forced to be cancelled.
 
@@ -47,11 +51,15 @@ If $e_f > D$, the rotation is forced to be cancelled.
 
 **Outstation turnaround [C6].** For a two-leg rotation with legs $f, f'$, if $z_r = 1$:
 
-$$t_{f'} \ge t_f + b_f + \tau_{f'}$$
+```math
+t_{f'} \ge t_f + b_f + \tau_{f'}
+```
 
 **Aircraft time [C1, C2, C6, C14].** Rotation $r$ on aircraft $a$ occupies the interval
 
-$$I_{ar} = [\,t_{\text{first}(r)} - \tau_{\text{first}(r)},\ \ t_{\text{last}(r)} + b_{\text{last}(r)}\,)$$
+```math
+I_{ar} = [\,t_{\text{first}(r)} - \tau_{\text{first}(r)},\ \ t_{\text{last}(r)} + b_{\text{last}(r)}\,)
+```
 
 For each aircraft, the optional intervals $I_{ar}$ (present if $x_{ar}=1$) and the fixed intervals
 $U_a$ do not overlap. Because the turnaround is part of the interval, an aircraft released from an
@@ -60,7 +68,9 @@ outage must also complete its turnaround before departure.
 **Location [C5].** Every rotation ends at the hub. If aircraft $a$ starts at outstation $q$, it can
 operate hub rotations only after one inbound rotation $r'$ that starts at $q$:
 
-$$x_{ar} \Rightarrow \bigvee_{r'} x_{ar'}, \qquad x_{ar} \wedge x_{ar'} \Rightarrow \text{start}(I_{ar}) \ge \text{end}(I_{ar'})$$
+```math
+x_{ar} \Rightarrow \bigvee_{r'} x_{ar'}, \qquad x_{ar} \wedge x_{ar'} \Rightarrow \text{start}(I_{ar}) \ge \text{end}(I_{ar'})
+```
 
 A rotation that starts at $q$ can be operated only by an aircraft that starts at $q$.
 
@@ -68,7 +78,9 @@ A rotation that starts at $q$ can be operated only by an aircraft that starts at
 during $[t_f + b_f,\ t_f + b_f + o_f)$. For each gate, these intervals and $U_g$ do not overlap.
 Compatibility depends on the aircraft that is actually assigned:
 
-$$y_{gf} \le \sum_{a:\ \text{type}(a) \in \text{types}(g)} x_{ar} \qquad f \in F_r$$
+```math
+y_{gf} \le \sum_{a:\ \text{type}(a) \in \text{types}(g)} x_{ar} \qquad f \in F_r
+```
 
 **Horizon.** The first turnaround starts at or after 0; the last handling ends by $H$.
 
@@ -89,10 +101,12 @@ successive rotations was also tried and rejected: it made the model larger and t
 
 ## Objective
 
-$$\min \sum_{r}\sum_{f \in F_r} (w_d + w_p n_f)\, d_f
+```math
+\min \sum_{r}\sum_{f \in F_r} (w_d + w_p n_f)\, d_f
 + \sum_r (1 - z_r) \sum_{f \in F_r} (w_c + w_{cp} n_f)\bigl(1 + w_\pi(\pi_f - 1)\bigr)
 + w_a \sum_r (z_r - x_{\bar a_r r})
-+ w_g \sum_f (z_{r(f)} - y_{\bar g_f f})$$
++ w_g \sum_f (z_{r(f)} - y_{\bar g_f f})
+```
 
 | Weight | Field | Default |
 |---|---|---:|
