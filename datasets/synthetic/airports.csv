@@ -1,0 +1,17 @@
+airport_id,name,is_hub
+HUB,Central Hub (fictional),True
+BAH,Bahrain,False
+DXB,Dubai,False
+KWI,Kuwait City,False
+MCT,Muscat,False
+RUH,Riyadh,False
+AMM,Amman,False
+CAI,Cairo,False
+KHI,Karachi,False
+BOM,Mumbai,False
+IST,Istanbul,False
+ATH,Athens,False
+NBO,Nairobi,False
+LHR,London,False
+CDG,Paris,False
+SIN,Singapore,False

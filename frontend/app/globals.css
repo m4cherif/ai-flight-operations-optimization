@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --color-plane: #f3f5f7;
+  --color-surface: #ffffff;
+  --color-ink: #17202b;
+  --color-muted: #55606e;
+  --color-line: #dce1e7;
+  --color-rail: #14202e;
+  --color-accent: #1b64be;
+  --color-accent-soft: #e6effa;
+
+  /* Chart series: baseline is neutral, the optimized plan carries the accent hue. */
+  --color-baseline: #8b96a5;
+  --color-optimized: #257de0;
+
+  /* Operational status; always paired with an icon or a text label. */
+  --color-good: #0aac23;
+  --color-warning: #fbb315;
+  --color-serious: #f18a59;
+  --color-critical: #dc3c3d;
+  --color-good-ink: #006c10;
+  --color-critical-ink: #a81f20;
+}
+
+@layer base {
+  body {
+    background: var(--color-plane);
+    color: var(--color-ink);
+    font-size: 14px;
+  }
+  button,
+  select,
+  summary {
+    cursor: pointer;
+  }
+  button:disabled,
+  select:disabled {
+    cursor: not-allowed;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .control {
+    height: 36px;
+    border: 1px solid #b8c1cc;
+    border-radius: 4px;
+    background: var(--color-surface);
+    padding: 0 10px;
+    color: var(--color-ink);
+  }
+  .control:disabled {
+    background: var(--color-plane);
+    color: var(--color-muted);
+  }
+  .button {
+    display: inline-flex;
+    height: 36px;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #b8c1cc;
+    border-radius: 4px;
+    background: var(--color-surface);
+    padding: 0 14px;
+    font-weight: 500;
+  }
+  .button:hover:not(:disabled) {
+    background: var(--color-plane);
+  }
+  .button-primary {
+    border-color: var(--color-accent);
+    background: var(--color-accent);
+    color: #fff;
+  }
+  .button-primary:hover:not(:disabled) {
+    background: #17549f;
+  }
+  .button:disabled {
+    opacity: 0.55;
+  }
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+  }
+  .table th {
+    white-space: nowrap;
+    border-bottom: 1px solid var(--color-line);
+    padding: 8px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-muted);
+  }
+  .table td {
+    border-bottom: 1px solid var(--color-line);
+    padding: 8px 12px;
+    vertical-align: top;
+  }
+  .table tbody tr:last-child td {
+    border-bottom: 0;
+  }
+  .table .num {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+}

@@ -1,0 +1,1301 @@
+[
+ {
+  "scenario_id": "normal",
+  "family": "normal",
+  "name": "Normal Operations",
+  "description": "Published schedule with four minor departure delays.",
+  "severity": "none",
+  "disruptions": [
+   {
+    "disruption_id": "N1",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F002A"
+    ],
+    "window": null,
+    "minutes": 10,
+    "severity": "none",
+    "constraint": "Cannot depart before scheduled time + 10 min"
+   },
+   {
+    "disruption_id": "N2",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F050A"
+    ],
+    "window": null,
+    "minutes": 15,
+    "severity": "none",
+    "constraint": "Cannot depart before scheduled time + 15 min"
+   },
+   {
+    "disruption_id": "N3",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F029B"
+    ],
+    "window": null,
+    "minutes": 15,
+    "severity": "none",
+    "constraint": "Cannot depart before scheduled time + 15 min"
+   },
+   {
+    "disruption_id": "N4",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F042B"
+    ],
+    "window": null,
+    "minutes": 15,
+    "severity": "none",
+    "constraint": "Cannot depart before scheduled time + 15 min"
+   }
+  ]
+ },
+ {
+  "scenario_id": "aircraft_unavailability_low",
+  "family": "aircraft_unavailability",
+  "name": "Aircraft Unavailability",
+  "description": "Aircraft are withdrawn from service from 06:00 UTC on day 1.",
+  "severity": "low",
+  "disruptions": [
+   {
+    "disruption_id": "A1",
+    "type": "aircraft_unavailable",
+    "resource_ids": [
+     "SYN-08"
+    ],
+    "window": {
+     "start": 360,
+     "end": 720
+    },
+    "minutes": null,
+    "severity": "low",
+    "constraint": "Aircraft cannot fly or be prepared for departure"
+   }
+  ]
+ },
+ {
+  "scenario_id": "aircraft_unavailability_moderate",
+  "family": "aircraft_unavailability",
+  "name": "Aircraft Unavailability",
+  "description": "Aircraft are withdrawn from service from 06:00 UTC on day 1.",
+  "severity": "moderate",
+  "disruptions": [
+   {
+    "disruption_id": "A1",
+    "type": "aircraft_unavailable",
+    "resource_ids": [
+     "SYN-08"
+    ],
+    "window": {
+     "start": 360,
+     "end": 960
+    },
+    "minutes": null,
+    "severity": "moderate",
+    "constraint": "Aircraft cannot fly or be prepared for departure"
+   },
+   {
+    "disruption_id": "A2",
+    "type": "aircraft_unavailable",
+    "resource_ids": [
+     "SYN-14"
+    ],
+    "window": {
+     "start": 360,
+     "end": 960
+    },
+    "minutes": null,
+    "severity": "moderate",
+    "constraint": "Aircraft cannot fly or be prepared for departure"
+   }
+  ]
+ },
+ {
+  "scenario_id": "aircraft_unavailability_severe",
+  "family": "aircraft_unavailability",
+  "name": "Aircraft Unavailability",
+  "description": "Aircraft are withdrawn from service from 06:00 UTC on day 1.",
+  "severity": "severe",
+  "disruptions": [
+   {
+    "disruption_id": "A1",
+    "type": "aircraft_unavailable",
+    "resource_ids": [
+     "SYN-08"
+    ],
+    "window": {
+     "start": 360,
+     "end": 1260
+    },
+    "minutes": null,
+    "severity": "severe",
+    "constraint": "Aircraft cannot fly or be prepared for departure"
+   },
+   {
+    "disruption_id": "A2",
+    "type": "aircraft_unavailable",
+    "resource_ids": [
+     "SYN-14"
+    ],
+    "window": {
+     "start": 360,
+     "end": 1260
+    },
+    "minutes": null,
+    "severity": "severe",
+    "constraint": "Aircraft cannot fly or be prepared for departure"
+   },
+   {
+    "disruption_id": "A3",
+    "type": "aircraft_unavailable",
+    "resource_ids": [
+     "SYN-09"
+    ],
+    "window": {
+     "start": 360,
+     "end": 1260
+    },
+    "minutes": null,
+    "severity": "severe",
+    "constraint": "Aircraft cannot fly or be prepared for departure"
+   },
+   {
+    "disruption_id": "A4",
+    "type": "aircraft_unavailable",
+    "resource_ids": [
+     "SYN-03"
+    ],
+    "window": {
+     "start": 360,
+     "end": 1260
+    },
+    "minutes": null,
+    "severity": "severe",
+    "constraint": "Aircraft cannot fly or be prepared for departure"
+   }
+  ]
+ },
+ {
+  "scenario_id": "gate_closure_low",
+  "family": "gate_closure",
+  "name": "Gate Closure",
+  "description": "Hub gates are closed from 07:00 UTC on day 1.",
+  "severity": "low",
+  "disruptions": [
+   {
+    "disruption_id": "G1",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G05"
+    ],
+    "window": {
+     "start": 420,
+     "end": 660
+    },
+    "minutes": null,
+    "severity": "low",
+    "constraint": "No arrival or departure handling at the gate"
+   },
+   {
+    "disruption_id": "G2",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G03"
+    ],
+    "window": {
+     "start": 420,
+     "end": 660
+    },
+    "minutes": null,
+    "severity": "low",
+    "constraint": "No arrival or departure handling at the gate"
+   }
+  ]
+ },
+ {
+  "scenario_id": "gate_closure_moderate",
+  "family": "gate_closure",
+  "name": "Gate Closure",
+  "description": "Hub gates are closed from 07:00 UTC on day 1.",
+  "severity": "moderate",
+  "disruptions": [
+   {
+    "disruption_id": "G1",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G05"
+    ],
+    "window": {
+     "start": 420,
+     "end": 780
+    },
+    "minutes": null,
+    "severity": "moderate",
+    "constraint": "No arrival or departure handling at the gate"
+   },
+   {
+    "disruption_id": "G2",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G03"
+    ],
+    "window": {
+     "start": 420,
+     "end": 780
+    },
+    "minutes": null,
+    "severity": "moderate",
+    "constraint": "No arrival or departure handling at the gate"
+   },
+   {
+    "disruption_id": "G3",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G06"
+    ],
+    "window": {
+     "start": 420,
+     "end": 780
+    },
+    "minutes": null,
+    "severity": "moderate",
+    "constraint": "No arrival or departure handling at the gate"
+   },
+   {
+    "disruption_id": "G4",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G09"
+    ],
+    "window": {
+     "start": 420,
+     "end": 780
+    },
+    "minutes": null,
+    "severity": "moderate",
+    "constraint": "No arrival or departure handling at the gate"
+   }
+  ]
+ },
+ {
+  "scenario_id": "gate_closure_severe",
+  "family": "gate_closure",
+  "name": "Gate Closure",
+  "description": "Hub gates are closed from 07:00 UTC on day 1.",
+  "severity": "severe",
+  "disruptions": [
+   {
+    "disruption_id": "G1",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G05"
+    ],
+    "window": {
+     "start": 420,
+     "end": 900
+    },
+    "minutes": null,
+    "severity": "severe",
+    "constraint": "No arrival or departure handling at the gate"
+   },
+   {
+    "disruption_id": "G2",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G03"
+    ],
+    "window": {
+     "start": 420,
+     "end": 900
+    },
+    "minutes": null,
+    "severity": "severe",
+    "constraint": "No arrival or departure handling at the gate"
+   },
+   {
+    "disruption_id": "G3",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G06"
+    ],
+    "window": {
+     "start": 420,
+     "end": 900
+    },
+    "minutes": null,
+    "severity": "severe",
+    "constraint": "No arrival or departure handling at the gate"
+   },
+   {
+    "disruption_id": "G4",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G09"
+    ],
+    "window": {
+     "start": 420,
+     "end": 900
+    },
+    "minutes": null,
+    "severity": "severe",
+    "constraint": "No arrival or departure handling at the gate"
+   },
+   {
+    "disruption_id": "G5",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G08"
+    ],
+    "window": {
+     "start": 420,
+     "end": 900
+    },
+    "minutes": null,
+    "severity": "severe",
+    "constraint": "No arrival or departure handling at the gate"
+   },
+   {
+    "disruption_id": "G6",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G04"
+    ],
+    "window": {
+     "start": 420,
+     "end": 900
+    },
+    "minutes": null,
+    "severity": "severe",
+    "constraint": "No arrival or departure handling at the gate"
+   }
+  ]
+ },
+ {
+  "scenario_id": "incoming_delays_low",
+  "family": "incoming_delays",
+  "name": "Incoming Flight Delays",
+  "description": "Selected day-1 inbound legs leave their outstation late.",
+  "severity": "low",
+  "disruptions": [
+   {
+    "disruption_id": "D1",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F016B"
+    ],
+    "window": null,
+    "minutes": 40,
+    "severity": "low",
+    "constraint": "Cannot depart before scheduled time + 40 min"
+   },
+   {
+    "disruption_id": "D2",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F028B"
+    ],
+    "window": null,
+    "minutes": 25,
+    "severity": "low",
+    "constraint": "Cannot depart before scheduled time + 25 min"
+   },
+   {
+    "disruption_id": "D3",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F049B"
+    ],
+    "window": null,
+    "minutes": 20,
+    "severity": "low",
+    "constraint": "Cannot depart before scheduled time + 20 min"
+   },
+   {
+    "disruption_id": "D4",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F013B"
+    ],
+    "window": null,
+    "minutes": 20,
+    "severity": "low",
+    "constraint": "Cannot depart before scheduled time + 20 min"
+   }
+  ]
+ },
+ {
+  "scenario_id": "incoming_delays_moderate",
+  "family": "incoming_delays",
+  "name": "Incoming Flight Delays",
+  "description": "Selected day-1 inbound legs leave their outstation late.",
+  "severity": "moderate",
+  "disruptions": [
+   {
+    "disruption_id": "D1",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F010B"
+    ],
+    "window": null,
+    "minutes": 85,
+    "severity": "moderate",
+    "constraint": "Cannot depart before scheduled time + 85 min"
+   },
+   {
+    "disruption_id": "D2",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F043B"
+    ],
+    "window": null,
+    "minutes": 70,
+    "severity": "moderate",
+    "constraint": "Cannot depart before scheduled time + 70 min"
+   },
+   {
+    "disruption_id": "D3",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F022B"
+    ],
+    "window": null,
+    "minutes": 55,
+    "severity": "moderate",
+    "constraint": "Cannot depart before scheduled time + 55 min"
+   },
+   {
+    "disruption_id": "D4",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F039B"
+    ],
+    "window": null,
+    "minutes": 85,
+    "severity": "moderate",
+    "constraint": "Cannot depart before scheduled time + 85 min"
+   },
+   {
+    "disruption_id": "D5",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F031B"
+    ],
+    "window": null,
+    "minutes": 70,
+    "severity": "moderate",
+    "constraint": "Cannot depart before scheduled time + 70 min"
+   },
+   {
+    "disruption_id": "D6",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F034B"
+    ],
+    "window": null,
+    "minutes": 65,
+    "severity": "moderate",
+    "constraint": "Cannot depart before scheduled time + 65 min"
+   },
+   {
+    "disruption_id": "D7",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F023B"
+    ],
+    "window": null,
+    "minutes": 55,
+    "severity": "moderate",
+    "constraint": "Cannot depart before scheduled time + 55 min"
+   }
+  ]
+ },
+ {
+  "scenario_id": "incoming_delays_severe",
+  "family": "incoming_delays",
+  "name": "Incoming Flight Delays",
+  "description": "Selected day-1 inbound legs leave their outstation late.",
+  "severity": "severe",
+  "disruptions": [
+   {
+    "disruption_id": "D1",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F015A"
+    ],
+    "window": null,
+    "minutes": 105,
+    "severity": "severe",
+    "constraint": "Cannot depart before scheduled time + 105 min"
+   },
+   {
+    "disruption_id": "D2",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F045A"
+    ],
+    "window": null,
+    "minutes": 95,
+    "severity": "severe",
+    "constraint": "Cannot depart before scheduled time + 95 min"
+   },
+   {
+    "disruption_id": "D3",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F001A"
+    ],
+    "window": null,
+    "minutes": 95,
+    "severity": "severe",
+    "constraint": "Cannot depart before scheduled time + 95 min"
+   },
+   {
+    "disruption_id": "D4",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F037B"
+    ],
+    "window": null,
+    "minutes": 90,
+    "severity": "severe",
+    "constraint": "Cannot depart before scheduled time + 90 min"
+   },
+   {
+    "disruption_id": "D5",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F012B"
+    ],
+    "window": null,
+    "minutes": 140,
+    "severity": "severe",
+    "constraint": "Cannot depart before scheduled time + 140 min"
+   },
+   {
+    "disruption_id": "D6",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F018B"
+    ],
+    "window": null,
+    "minutes": 115,
+    "severity": "severe",
+    "constraint": "Cannot depart before scheduled time + 115 min"
+   },
+   {
+    "disruption_id": "D7",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F025B"
+    ],
+    "window": null,
+    "minutes": 120,
+    "severity": "severe",
+    "constraint": "Cannot depart before scheduled time + 120 min"
+   },
+   {
+    "disruption_id": "D8",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F039B"
+    ],
+    "window": null,
+    "minutes": 125,
+    "severity": "severe",
+    "constraint": "Cannot depart before scheduled time + 125 min"
+   },
+   {
+    "disruption_id": "D9",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F017B"
+    ],
+    "window": null,
+    "minutes": 85,
+    "severity": "severe",
+    "constraint": "Cannot depart before scheduled time + 85 min"
+   },
+   {
+    "disruption_id": "D10",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F019B"
+    ],
+    "window": null,
+    "minutes": 105,
+    "severity": "severe",
+    "constraint": "Cannot depart before scheduled time + 105 min"
+   }
+  ]
+ },
+ {
+  "scenario_id": "turnaround_increase_low",
+  "family": "turnaround_increase",
+  "name": "Increased Turnaround Time",
+  "description": "Hub departures scheduled between 08:00 and 24:00 UTC on day 1 need longer turnarounds.",
+  "severity": "low",
+  "disruptions": [
+   {
+    "disruption_id": "T1",
+    "type": "turnaround_increase",
+    "resource_ids": [
+     "F012A",
+     "F018A",
+     "F028A",
+     "F031A",
+     "F011A",
+     "F017A",
+     "F003A",
+     "F046A",
+     "F013A",
+     "F007A",
+     "F019A",
+     "F044A",
+     "F021A",
+     "F038A",
+     "F023A",
+     "F026A",
+     "F014A",
+     "F004A",
+     "F040A",
+     "F032A",
+     "F029A",
+     "F042A",
+     "F008A",
+     "F050A",
+     "F035A",
+     "F024A",
+     "F027A",
+     "F005A",
+     "F009A"
+    ],
+    "window": null,
+    "minutes": 15,
+    "severity": "low",
+    "constraint": "Hub turnaround before departure extended by 15 min"
+   }
+  ]
+ },
+ {
+  "scenario_id": "turnaround_increase_moderate",
+  "family": "turnaround_increase",
+  "name": "Increased Turnaround Time",
+  "description": "Hub departures scheduled between 08:00 and 24:00 UTC on day 1 need longer turnarounds.",
+  "severity": "moderate",
+  "disruptions": [
+   {
+    "disruption_id": "T1",
+    "type": "turnaround_increase",
+    "resource_ids": [
+     "F012A",
+     "F018A",
+     "F028A",
+     "F031A",
+     "F011A",
+     "F017A",
+     "F003A",
+     "F046A",
+     "F013A",
+     "F007A",
+     "F019A",
+     "F044A",
+     "F021A",
+     "F038A",
+     "F023A",
+     "F026A",
+     "F014A",
+     "F004A",
+     "F040A",
+     "F032A",
+     "F029A",
+     "F042A",
+     "F008A",
+     "F050A",
+     "F035A",
+     "F024A",
+     "F027A",
+     "F005A",
+     "F009A"
+    ],
+    "window": null,
+    "minutes": 30,
+    "severity": "moderate",
+    "constraint": "Hub turnaround before departure extended by 30 min"
+   }
+  ]
+ },
+ {
+  "scenario_id": "turnaround_increase_severe",
+  "family": "turnaround_increase",
+  "name": "Increased Turnaround Time",
+  "description": "Hub departures scheduled between 08:00 and 24:00 UTC on day 1 need longer turnarounds.",
+  "severity": "severe",
+  "disruptions": [
+   {
+    "disruption_id": "T1",
+    "type": "turnaround_increase",
+    "resource_ids": [
+     "F012A",
+     "F018A",
+     "F028A",
+     "F031A",
+     "F011A",
+     "F017A",
+     "F003A",
+     "F046A",
+     "F013A",
+     "F007A",
+     "F019A",
+     "F044A",
+     "F021A",
+     "F038A",
+     "F023A",
+     "F026A",
+     "F014A",
+     "F004A",
+     "F040A",
+     "F032A",
+     "F029A",
+     "F042A",
+     "F008A",
+     "F050A",
+     "F035A",
+     "F024A",
+     "F027A",
+     "F005A",
+     "F009A"
+    ],
+    "window": null,
+    "minutes": 50,
+    "severity": "severe",
+    "constraint": "Hub turnaround before departure extended by 50 min"
+   }
+  ]
+ },
+ {
+  "scenario_id": "combined_low",
+  "family": "combined",
+  "name": "Combined Operational Disruption",
+  "description": "Aircraft unavailability, gate closures and incoming delays occur together.",
+  "severity": "low",
+  "disruptions": [
+   {
+    "disruption_id": "A1",
+    "type": "aircraft_unavailable",
+    "resource_ids": [
+     "SYN-08"
+    ],
+    "window": {
+     "start": 360,
+     "end": 720
+    },
+    "minutes": null,
+    "severity": "low",
+    "constraint": "Aircraft cannot fly or be prepared for departure"
+   },
+   {
+    "disruption_id": "G1",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G05"
+    ],
+    "window": {
+     "start": 420,
+     "end": 660
+    },
+    "minutes": null,
+    "severity": "low",
+    "constraint": "No arrival or departure handling at the gate"
+   },
+   {
+    "disruption_id": "G2",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G03"
+    ],
+    "window": {
+     "start": 420,
+     "end": 660
+    },
+    "minutes": null,
+    "severity": "low",
+    "constraint": "No arrival or departure handling at the gate"
+   },
+   {
+    "disruption_id": "D1",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F016B"
+    ],
+    "window": null,
+    "minutes": 40,
+    "severity": "low",
+    "constraint": "Cannot depart before scheduled time + 40 min"
+   },
+   {
+    "disruption_id": "D2",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F028B"
+    ],
+    "window": null,
+    "minutes": 25,
+    "severity": "low",
+    "constraint": "Cannot depart before scheduled time + 25 min"
+   },
+   {
+    "disruption_id": "D3",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F049B"
+    ],
+    "window": null,
+    "minutes": 20,
+    "severity": "low",
+    "constraint": "Cannot depart before scheduled time + 20 min"
+   },
+   {
+    "disruption_id": "D4",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F013B"
+    ],
+    "window": null,
+    "minutes": 20,
+    "severity": "low",
+    "constraint": "Cannot depart before scheduled time + 20 min"
+   }
+  ]
+ },
+ {
+  "scenario_id": "combined_moderate",
+  "family": "combined",
+  "name": "Combined Operational Disruption",
+  "description": "Aircraft unavailability, gate closures and incoming delays occur together.",
+  "severity": "moderate",
+  "disruptions": [
+   {
+    "disruption_id": "A1",
+    "type": "aircraft_unavailable",
+    "resource_ids": [
+     "SYN-08"
+    ],
+    "window": {
+     "start": 360,
+     "end": 960
+    },
+    "minutes": null,
+    "severity": "moderate",
+    "constraint": "Aircraft cannot fly or be prepared for departure"
+   },
+   {
+    "disruption_id": "A2",
+    "type": "aircraft_unavailable",
+    "resource_ids": [
+     "SYN-14"
+    ],
+    "window": {
+     "start": 360,
+     "end": 960
+    },
+    "minutes": null,
+    "severity": "moderate",
+    "constraint": "Aircraft cannot fly or be prepared for departure"
+   },
+   {
+    "disruption_id": "G1",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G05"
+    ],
+    "window": {
+     "start": 420,
+     "end": 780
+    },
+    "minutes": null,
+    "severity": "moderate",
+    "constraint": "No arrival or departure handling at the gate"
+   },
+   {
+    "disruption_id": "G2",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G03"
+    ],
+    "window": {
+     "start": 420,
+     "end": 780
+    },
+    "minutes": null,
+    "severity": "moderate",
+    "constraint": "No arrival or departure handling at the gate"
+   },
+   {
+    "disruption_id": "G3",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G06"
+    ],
+    "window": {
+     "start": 420,
+     "end": 780
+    },
+    "minutes": null,
+    "severity": "moderate",
+    "constraint": "No arrival or departure handling at the gate"
+   },
+   {
+    "disruption_id": "G4",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G09"
+    ],
+    "window": {
+     "start": 420,
+     "end": 780
+    },
+    "minutes": null,
+    "severity": "moderate",
+    "constraint": "No arrival or departure handling at the gate"
+   },
+   {
+    "disruption_id": "D1",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F010B"
+    ],
+    "window": null,
+    "minutes": 85,
+    "severity": "moderate",
+    "constraint": "Cannot depart before scheduled time + 85 min"
+   },
+   {
+    "disruption_id": "D2",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F043B"
+    ],
+    "window": null,
+    "minutes": 70,
+    "severity": "moderate",
+    "constraint": "Cannot depart before scheduled time + 70 min"
+   },
+   {
+    "disruption_id": "D3",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F022B"
+    ],
+    "window": null,
+    "minutes": 55,
+    "severity": "moderate",
+    "constraint": "Cannot depart before scheduled time + 55 min"
+   },
+   {
+    "disruption_id": "D4",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F039B"
+    ],
+    "window": null,
+    "minutes": 85,
+    "severity": "moderate",
+    "constraint": "Cannot depart before scheduled time + 85 min"
+   },
+   {
+    "disruption_id": "D5",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F031B"
+    ],
+    "window": null,
+    "minutes": 70,
+    "severity": "moderate",
+    "constraint": "Cannot depart before scheduled time + 70 min"
+   },
+   {
+    "disruption_id": "D6",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F034B"
+    ],
+    "window": null,
+    "minutes": 65,
+    "severity": "moderate",
+    "constraint": "Cannot depart before scheduled time + 65 min"
+   },
+   {
+    "disruption_id": "D7",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F023B"
+    ],
+    "window": null,
+    "minutes": 55,
+    "severity": "moderate",
+    "constraint": "Cannot depart before scheduled time + 55 min"
+   }
+  ]
+ },
+ {
+  "scenario_id": "combined_severe",
+  "family": "combined",
+  "name": "Combined Operational Disruption",
+  "description": "Aircraft unavailability, gate closures and incoming delays occur together.",
+  "severity": "severe",
+  "disruptions": [
+   {
+    "disruption_id": "A1",
+    "type": "aircraft_unavailable",
+    "resource_ids": [
+     "SYN-08"
+    ],
+    "window": {
+     "start": 360,
+     "end": 1260
+    },
+    "minutes": null,
+    "severity": "severe",
+    "constraint": "Aircraft cannot fly or be prepared for departure"
+   },
+   {
+    "disruption_id": "A2",
+    "type": "aircraft_unavailable",
+    "resource_ids": [
+     "SYN-14"
+    ],
+    "window": {
+     "start": 360,
+     "end": 1260
+    },
+    "minutes": null,
+    "severity": "severe",
+    "constraint": "Aircraft cannot fly or be prepared for departure"
+   },
+   {
+    "disruption_id": "A3",
+    "type": "aircraft_unavailable",
+    "resource_ids": [
+     "SYN-09"
+    ],
+    "window": {
+     "start": 360,
+     "end": 1260
+    },
+    "minutes": null,
+    "severity": "severe",
+    "constraint": "Aircraft cannot fly or be prepared for departure"
+   },
+   {
+    "disruption_id": "A4",
+    "type": "aircraft_unavailable",
+    "resource_ids": [
+     "SYN-03"
+    ],
+    "window": {
+     "start": 360,
+     "end": 1260
+    },
+    "minutes": null,
+    "severity": "severe",
+    "constraint": "Aircraft cannot fly or be prepared for departure"
+   },
+   {
+    "disruption_id": "G1",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G05"
+    ],
+    "window": {
+     "start": 420,
+     "end": 900
+    },
+    "minutes": null,
+    "severity": "severe",
+    "constraint": "No arrival or departure handling at the gate"
+   },
+   {
+    "disruption_id": "G2",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G03"
+    ],
+    "window": {
+     "start": 420,
+     "end": 900
+    },
+    "minutes": null,
+    "severity": "severe",
+    "constraint": "No arrival or departure handling at the gate"
+   },
+   {
+    "disruption_id": "G3",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G06"
+    ],
+    "window": {
+     "start": 420,
+     "end": 900
+    },
+    "minutes": null,
+    "severity": "severe",
+    "constraint": "No arrival or departure handling at the gate"
+   },
+   {
+    "disruption_id": "G4",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G09"
+    ],
+    "window": {
+     "start": 420,
+     "end": 900
+    },
+    "minutes": null,
+    "severity": "severe",
+    "constraint": "No arrival or departure handling at the gate"
+   },
+   {
+    "disruption_id": "G5",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G08"
+    ],
+    "window": {
+     "start": 420,
+     "end": 900
+    },
+    "minutes": null,
+    "severity": "severe",
+    "constraint": "No arrival or departure handling at the gate"
+   },
+   {
+    "disruption_id": "G6",
+    "type": "gate_closure",
+    "resource_ids": [
+     "G04"
+    ],
+    "window": {
+     "start": 420,
+     "end": 900
+    },
+    "minutes": null,
+    "severity": "severe",
+    "constraint": "No arrival or departure handling at the gate"
+   },
+   {
+    "disruption_id": "D1",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F015A"
+    ],
+    "window": null,
+    "minutes": 105,
+    "severity": "severe",
+    "constraint": "Cannot depart before scheduled time + 105 min"
+   },
+   {
+    "disruption_id": "D2",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F045A"
+    ],
+    "window": null,
+    "minutes": 95,
+    "severity": "severe",
+    "constraint": "Cannot depart before scheduled time + 95 min"
+   },
+   {
+    "disruption_id": "D3",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F001A"
+    ],
+    "window": null,
+    "minutes": 95,
+    "severity": "severe",
+    "constraint": "Cannot depart before scheduled time + 95 min"
+   },
+   {
+    "disruption_id": "D4",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F037B"
+    ],
+    "window": null,
+    "minutes": 90,
+    "severity": "severe",
+    "constraint": "Cannot depart before scheduled time + 90 min"
+   },
+   {
+    "disruption_id": "D5",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F012B"
+    ],
+    "window": null,
+    "minutes": 140,
+    "severity": "severe",
+    "constraint": "Cannot depart before scheduled time + 140 min"
+   },
+   {
+    "disruption_id": "D6",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F018B"
+    ],
+    "window": null,
+    "minutes": 115,
+    "severity": "severe",
+    "constraint": "Cannot depart before scheduled time + 115 min"
+   },
+   {
+    "disruption_id": "D7",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F025B"
+    ],
+    "window": null,
+    "minutes": 120,
+    "severity": "severe",
+    "constraint": "Cannot depart before scheduled time + 120 min"
+   },
+   {
+    "disruption_id": "D8",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F039B"
+    ],
+    "window": null,
+    "minutes": 125,
+    "severity": "severe",
+    "constraint": "Cannot depart before scheduled time + 125 min"
+   },
+   {
+    "disruption_id": "D9",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F017B"
+    ],
+    "window": null,
+    "minutes": 85,
+    "severity": "severe",
+    "constraint": "Cannot depart before scheduled time + 85 min"
+   },
+   {
+    "disruption_id": "D10",
+    "type": "flight_delay",
+    "resource_ids": [
+     "F019B"
+    ],
+    "window": null,
+    "minutes": 105,
+    "severity": "severe",
+    "constraint": "Cannot depart before scheduled time + 105 min"
+   }
+  ]
+ }
+]
